@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Readeck TOS 7 Docker application.
+# File name MUST be: readeck.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck 是一款为 TerraMaster NAS 打造的开源书签与稍后阅读应用：在 Web 界面保存网页，稍后无干扰地阅读，还可添加标签、收藏和全文搜索。基于 Readeck 官方容器镜像打包（AGPL-3.0 许可证），内置 SQLite，单个容器即是完整安装。没有预置账户：首次使用时请在 Web 界面创建管理员账户。在首个账户创建之前，任何能访问该端口的人都可能抢先创建，因此请尽快完成设置，在此之前仅在可信局域网中使用，不要暴露到局域网之外。密钥在首次启动时自动生成并保存在数据文件夹中。数据保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份，并妥善保管备份。"
+
+[zh-hk]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck 是一款為 TerraMaster NAS 打造的開源書籤與稍後閱讀應用：在 Web 介面儲存網頁，稍後無干擾地閱讀，還可加入標籤、收藏和全文搜尋。基於 Readeck 官方容器映像打包（AGPL-3.0 授權），內置 SQLite，單個容器即是完整安裝。沒有預置帳戶：首次使用時請在 Web 介面建立管理員帳戶。在首個帳戶建立之前，任何能存取該連接埠的人都可能搶先建立，因此請盡快完成設定，在此之前僅在可信區域網路中使用，不要暴露到區域網路之外。金鑰在首次啟動時自動產生並保存在資料資料夾中。資料保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份，並妥善保管備份。"
+
+[en-us]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck is an open-source bookmark and read-it-later application for your TerraMaster NAS: save web pages from the web interface and read them later, distraction-free, with labels, favorites and full-text search. Packaged from the official Readeck container image (AGPL-3.0 license) with embedded SQLite, so a single container is a complete installation. No account is pre-created: on first use, create the administrator account in the web interface. Until that first account exists, anyone who can reach the port could create it first, so set it up promptly, keep it on a trusted LAN until then, and do not expose it beyond the LAN before setup is complete. The secret key is generated automatically on first start and stored in the data folder. Data is stored in the TOS data folder; back it up with the rest of your NAS data and keep the backup private."
+
+[ko-kr]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck는 TerraMaster NAS를 위한 오픈소스 북마크 및 나중에 읽기 앱입니다. 웹 인터페이스에서 웹 페이지를 저장하고 나중에 방해 없이 읽을 수 있으며 레이블, 즐겨찾기, 전체 텍스트 검색을 지원합니다. Readeck 공식 컨테이너 이미지(AGPL-3.0 라이선스)로 패키징되었으며 SQLite가 내장되어 단일 컨테이너가 완전한 설치입니다. 미리 생성된 계정은 없습니다. 처음 사용할 때 웹 인터페이스에서 관리자 계정을 만드세요. 첫 계정이 만들어지기 전까지 포트에 접근할 수 있는 누구나 먼저 만들 수 있으므로 신속히 설정하고 그전까지는 신뢰할 수 있는 LAN에서만 사용하며 설정이 끝나기 전에 LAN 밖에 노출하지 마세요. 비밀 키는 첫 시작 시 자동으로 생성되어 데이터 폴더에 저장됩니다. 데이터는 TOS 데이터 폴더에 저장되며 NAS의 다른 데이터와 함께 백업하고 백업을 비공개로 보관하세요."
+
+[ja-jp]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck は TerraMaster NAS のためのオープンソースのブックマーク／「あとで読む」アプリです。Web インターフェースで Web ページを保存し、後で集中して読むことができ、ラベル・お気に入り・全文検索も使えます。Readeck 公式コンテナイメージ（AGPL-3.0 ライセンス）でパッケージ化され、SQLite 内蔵のため単一コンテナで完全なインストールです。既定アカウントはありません。初回使用時に Web インターフェースで管理者アカウントを作成してください。最初のアカウントが作成されるまでは、ポートに到達できる誰でも先に作成できてしまうため、速やかにセットアップし、それまでは信頼できる LAN 内でのみ使用し、完了前に LAN 外へ公開しないでください。秘密鍵は初回起動時に自動生成され、データフォルダに保存されます。データは TOS データフォルダに保存されます。NAS の他のデータと一緒にバックアップし、バックアップは非公開に保ってください。"
+
+[de-de]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck ist eine Open-Source-App für Lesezeichen und späteres Lesen für Ihr TerraMaster NAS: Speichern Sie Webseiten in der Weboberfläche und lesen Sie sie später ohne Ablenkung, mit Labels, Favoriten und Volltextsuche. Gepackt aus dem offiziellen Readeck-Container-Image (AGPL-3.0-Lizenz) mit eingebettetem SQLite, sodass ein einzelner Container eine vollständige Installation ist. Es ist kein Konto vorangelegt: Erstellen Sie bei der ersten Verwendung das Administratorkonto in der Weboberfläche. Bis dieses erste Konto existiert, könnte es jeder zuerst erstellen, der den Port erreicht, also richten Sie es umgehend ein, nutzen Sie es bis dahin nur in einem vertrauenswürdigen LAN und legen Sie es vor Abschluss der Einrichtung nicht außerhalb des LAN offen. Der geheime Schlüssel wird beim ersten Start automatisch erzeugt und im Datenordner gespeichert. Die Daten werden im TOS-Datenordner gespeichert; sichern Sie ihn mit den übrigen NAS-Daten und halten Sie die Sicherung privat."
+
+[fr-fr]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck est une application open source de favoris et de lecture différée pour votre NAS TerraMaster : enregistrez des pages web depuis l'interface web et lisez-les plus tard, sans distraction, avec étiquettes, favoris et recherche plein texte. Empaqueté à partir de l'image de conteneur officielle Readeck (licence AGPL-3.0) avec SQLite intégré, un seul conteneur constitue une installation complète. Aucun compte n'est pré-créé : lors de la première utilisation, créez le compte administrateur dans l'interface web. Tant que ce premier compte n'existe pas, toute personne pouvant atteindre le port pourrait le créer en premier, configurez-le donc rapidement, gardez-le sur un réseau local de confiance jusque-là et ne l'exposez pas au-delà avant la fin de la configuration. La clé secrète est générée automatiquement au premier démarrage et stockée dans le dossier de données. Les données sont stockées dans le dossier de données TOS ; sauvegardez-le avec le reste des données du NAS et gardez la sauvegarde privée."
+
+[it-it]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck è un'applicazione open source per segnalibri e lettura differita per il tuo NAS TerraMaster: salva pagine web dall'interfaccia web e leggile più tardi senza distrazioni, con etichette, preferiti e ricerca a testo intero. Pacchettizzato dall'immagine container ufficiale Readeck (licenza AGPL-3.0) con SQLite integrato, un singolo contenitore è un'installazione completa. Nessun account è pre-creato: al primo utilizzo, crea l'account amministratore nell'interfaccia web. Finché quel primo account non esiste, chiunque possa raggiungere la porta potrebbe crearlo per primo, quindi configuralo prontamente, mantienilo su una LAN affidabile fino ad allora e non esporlo oltre la LAN prima che la configurazione sia completa. La chiave segreta viene generata automaticamente al primo avvio e archiviata nella cartella dati. I dati sono archiviati nella cartella dati TOS; eseguine il backup con il resto dei dati del NAS e mantieni il backup privato."
+
+[es-es]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck es una aplicación de código abierto de marcadores y lectura posterior para tu NAS TerraMaster: guarda páginas web desde la interfaz web y léelas después sin distracciones, con etiquetas, favoritos y búsqueda de texto completo. Empaquetado desde la imagen de contenedor oficial de Readeck (licencia AGPL-3.0) con SQLite integrado, un solo contenedor es una instalación completa. No hay ninguna cuenta precreada: en el primer uso, crea la cuenta de administrador en la interfaz web. Hasta que exista esa primera cuenta, cualquiera que pueda llegar al puerto podría crearla primero, así que configúrala pronto, mantenlo en una LAN de confianza hasta entonces y no lo expongas fuera de la LAN antes de completar la configuración. La clave secreta se genera automáticamente en el primer inicio y se guarda en la carpeta de datos. Los datos se guardan en la carpeta de datos de TOS; haz una copia de seguridad junto con el resto de datos del NAS y mantén la copia en privado."
+
+[hu-hu]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "A Readeck egy nyílt forráskódú könyvjelző- és később olvasásra szolgáló alkalmazás a TerraMaster NAS-hoz: mentse a weboldalakat a webes felületről, és olvassa őket később, zavaró tényezők nélkül, címkékkel, kedvencekkel és teljes szöveges kereséssel. A hivatalos Readeck konténerképből csomagolva (AGPL-3.0 licenc), beágyazott SQLite-tal, így egyetlen konténer teljes telepítést ad. Nincs előre létrehozott fiók: első használatkor hozza létre a rendszergazdai fiókot a webes felületen. Amíg ez az első fiók nem létezik, bárki létrehozhatja elsőként, aki eléri a portot, ezért állítsa be haladéktalanul, addig csak megbízható LAN-on használja, és a beállítás befejezése előtt ne tegye elérhetővé a LAN-on kívül. A titkos kulcs az első indításkor automatikusan létrejön, és az adatmappában tárolódik. Az adatok a TOS adatmappában tárolódnak; készítsen róla biztonsági mentést a NAS többi adatával együtt, és tartsa a mentést privátan."
+
+[pl-pl]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck to otwartoźródłowa aplikacja zakładek i czytania na później dla Twojego NAS TerraMaster: zapisuj strony internetowe w interfejsie webowym i czytaj je później bez rozpraszaczy, z etykietami, ulubionymi i wyszukiwaniem pełnotekstowym. Spakowane z oficjalnego obrazu kontenera Readeck (licencja AGPL-3.0) z wbudowanym SQLite, więc jeden kontener to kompletna instalacja. Żadne konto nie jest wstępnie utworzone: przy pierwszym użyciu utwórz konto administratora w interfejsie webowym. Dopóki to pierwsze konto nie istnieje, każdy, kto może dotrzeć do portu, mógłby utworzyć je jako pierwszy, więc skonfiguruj je niezwłocznie, do tego czasu używaj tylko w zaufanej sieci LAN i nie wystawiaj poza LAN przed zakończeniem konfiguracji. Klucz tajny jest generowany automatycznie przy pierwszym uruchomieniu i przechowywany w folderze danych. Dane są przechowywane w folderze danych TOS; twórz jego kopię zapasową wraz z pozostałymi danymi NAS i przechowuj kopię prywatnie."
+
+[tr-tr]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck, TerraMaster NAS'ınız için açık kaynaklı bir yer imi ve daha sonra oku uygulamasıdır: web arayüzünden web sayfalarını kaydedin ve daha sonra dikkat dağıtıcı olmadan, etiketler, favoriler ve tam metin aramasıyla okuyun. Resmi Readeck kapsayıcı görüntüsünden (AGPL-3.0 lisansı) paketlenmiştir, gömülü SQLite içerir, tek kapsayıcı eksiksiz bir kurulumdur. Önceden oluşturulmuş hesap yoktur: ilk kullanımda yönetici hesabını web arayüzünde oluşturun. Bu ilk hesap var olana kadar bağlantı noktasına ulaşabilen herkes onu ilk oluşturabilir, bu yüzden hemen kurun, o zamana kadar yalnızca güvenilir bir LAN'da kullanın ve kurulum tamamlanmadan önce LAN dışına açmayın. Gizli anahtar ilk başlatmada otomatik oluşturulur ve veri klasöründe saklanır. Veriler TOS veri klasöründe saklanır; NAS verilerinizin geri kalanıyla birlikte yedekleyin ve yedeği gizli tutun."
+
+[ru-ru]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck — открытое приложение закладок и «прочитать позже» для вашего NAS TerraMaster: сохраняйте веб-страницы в веб-интерфейсе и читайте их позже без отвлекающих элементов, с метками, избранным и полнотекстовым поиском. Упаковано из официального контейнерного образа Readeck (лицензия AGPL-3.0) со встроенным SQLite, поэтому один контейнер — это полная установка. Предварительно созданной учётной записи нет: при первом использовании создайте учётную запись администратора в веб-интерфейсе. Пока эта первая учётная запись не существует, её мог бы создать первым любой, кто может достичь порта, поэтому настройте её незамедлительно, до этого используйте только в доверенной локальной сети и не открывайте доступ за её пределы до завершения настройки. Секретный ключ генерируется автоматически при первом запуске и хранится в папке данных. Данные хранятся в папке данных TOS; создавайте её резервную копию вместе с остальными данными NAS и храните копию в тайне."
+
+[pt-pt]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "O Readeck é uma aplicação de código aberto de marcadores e leitura posterior para o seu NAS TerraMaster: guarde páginas web na interface web e leia-as depois, sem distrações, com etiquetas, favoritos e pesquisa de texto integral. Empacotado a partir da imagem de contentor oficial do Readeck (licença AGPL-3.0) com SQLite incorporado, um único contentor é uma instalação completa. Nenhuma conta está pré-criada: na primeira utilização, crie a conta de administrador na interface web. Até essa primeira conta existir, qualquer pessoa que consiga alcançar a porta poderia criá-la primeiro, por isso configure-a prontamente, mantenha-o numa LAN de confiança até lá e não o exponha fora da LAN antes de a configuração estar completa. A chave secreta é gerada automaticamente no primeiro arranque e guardada na pasta de dados. Os dados são guardados na pasta de dados TOS; faça cópia de segurança juntamente com o resto dos dados do NAS e mantenha a cópia privada."
+
+[cs-cz]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck je open-source aplikace záložek a čtení na později pro váš NAS TerraMaster: ukládejte webové stránky ve webovém rozhraní a čtěte je později bez rušivých prvků, se štítky, oblíbenými a fulltextovým vyhledáváním. Zabaleno z oficiálního kontejnerového obrazu Readeck (licence AGPL-3.0) s vestavěným SQLite, takže jeden kontejner je kompletní instalace. Žádný účet není předem vytvořen: při prvním použití vytvořte účet správce ve webovém rozhraní. Dokud tento první účet neexistuje, mohl by ho jako první vytvořit kdokoli, kdo dosáhne na port, proto jej nastavte neprodleně, do té doby používejte pouze v důvěryhodné síti LAN a před dokončením nastavení nevystavujte mimo LAN. Tajný klíč se při prvním spuštění automaticky vygeneruje a uloží do složky dat. Data jsou uložena ve složce dat TOS; zálohujte ji spolu se zbytkem dat NAS a zálohu uchovávejte v soukromí."
+
+[da-dk]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck er en open source-app til bogmærker og at læse senere på din TerraMaster NAS: gem websider fra webgrænsefladen og læs dem senere uden forstyrrelser, med etiketter, favoritter og fuldtekstsøgning. Pakket fra det officielle Readeck-containerimage (AGPL-3.0-licens) med indbygget SQLite, så en enkelt container er en komplet installation. Der er ingen forudoprettet konto: Opret administratorkontoen i webgrænsefladen ved første brug. Indtil den første konto findes, kunne enhver, der kan nå porten, oprette den først, så sæt den op med det samme, brug kun på et betroet LAN indtil da, og eksponér ikke uden for LAN, før opsætningen er færdig. Den hemmelige nøgle genereres automatisk ved første start og gemmes i datamappen. Data gemmes i TOS-datamappen; sikkerhedskopiér den sammen med resten af NAS-dataene, og hold sikkerhedskopien privat."
+
+[nl-nl]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck is een open-source app voor bladwijzers en later lezen voor je TerraMaster NAS: sla webpagina's op vanuit de webinterface en lees ze later zonder afleiding, met labels, favorieten en zoeken in volledige tekst. Verpakt vanuit de officiële Readeck-containerimage (AGPL-3.0-licentie) met ingebouwde SQLite, zodat één container een complete installatie is. Er is geen vooraf aangemaakt account: maak bij het eerste gebruik het beheerdersaccount aan in de webinterface. Totdat dat eerste account bestaat, zou iedereen die de poort kan bereiken het als eerste kunnen aanmaken, dus stel het snel in, gebruik het tot dan alleen op een vertrouwd LAN en stel het niet bloot buiten het LAN voordat de installatie voltooid is. De geheime sleutel wordt bij de eerste start automatisch gegenereerd en opgeslagen in de gegevensmap. Gegevens worden opgeslagen in de TOS-gegevensmap; maak er een back-up van samen met de rest van de NAS-gegevens en houd de back-up privé."
+
+[nb-no]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck er en åpen kildekode-app for bokmerker og å lese senere på din TerraMaster NAS: lagre nettsider fra webgrensesnittet og les dem senere uten forstyrrelser, med etiketter, favoritter og fulltekstsøk. Pakket fra det offisielle Readeck-containerbildet (AGPL-3.0-lisens) med innebygd SQLite, slik at én container er en komplett installasjon. Ingen konto er forhåndsopprettet: Opprett administratorkontoen i webgrensesnittet ved første bruk. Inntil den første kontoen finnes, kunne alle som kan nå porten opprette den først, så sett den opp umiddelbart, bruk kun på et pålitelig LAN inntil da, og ikke eksponer utenfor LAN før oppsettet er fullført. Den hemmelige nøkkelen genereres automatisk ved første oppstart og lagres i datamappen. Data lagres i TOS-datamappen; sikkerhetskopier den sammen med resten av NAS-dataene, og hold sikkerhetskopien privat."
+
+[sv-se]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck är en app med öppen källkod för bokmärken och att läsa senare på din TerraMaster NAS: spara webbsidor från webbgränssnittet och läs dem senare utan störningar, med etiketter, favoriter och fulltextsökning. Paketerad från den officiella Readeck-containeravbildningen (AGPL-3.0-licens) med inbäddad SQLite, så en enda container är en komplett installation. Inget konto är förskapat: Skapa administratörskontot i webbgränssnittet vid första användning. Tills det första kontot finns skulle alla som kan nå porten kunna skapa det först, så ställ in det omedelbart, använd endast på ett betrott LAN tills dess och exponera inte utanför LAN innan installationen är klar. Den hemliga nyckeln genereras automatiskt vid första starten och lagras i datamappen. Data lagras i TOS-datamappen; säkerhetskopiera den tillsammans med resten av NAS-data och håll säkerhetskopian privat."
+
+[el-gr]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Το Readeck είναι μια εφαρμογή ανοιχτού κώδικα για σελιδοδείκτες και ανάγνωση αργότερα στο TerraMaster NAS σας: αποθηκεύστε ιστοσελίδες από τη διεπαφή web και διαβάστε τις αργότερα χωρίς περισπασμούς, με ετικέτες, αγαπημένα και αναζήτηση πλήρους κειμένου. Συσκευασμένο από την επίσημη εικόνα κοντέινερ Readeck (άδεια AGPL-3.0) με ενσωματωμένο SQLite, ένα μόνο κοντέινερ είναι πλήρης εγκατάσταση. Δεν υπάρχει προκατασκευασμένος λογαριασμός: κατά την πρώτη χρήση, δημιουργήστε τον λογαριασμό διαχειριστή στη διεπαφή web. Μέχρι να υπάρξει αυτός ο πρώτος λογαριασμός, όποιος μπορεί να φτάσει στη θύρα θα μπορούσε να τον δημιουργήσει πρώτος, οπότε ρυθμίστε τον άμεσα, χρησιμοποιήστε το μόνο σε αξιόπιστο LAN μέχρι τότε και μην το εκθέτετε εκτός LAN πριν ολοκληρωθεί η ρύθμιση. Το μυστικό κλειδί δημιουργείται αυτόματα κατά την πρώτη εκκίνηση και αποθηκεύεται στον φάκελο δεδομένων. Τα δεδομένα αποθηκεύονται στον φάκελο δεδομένων TOS· δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα NAS και κρατήστε το αντίγραφο ιδιωτικό."
+
+[ro-ro]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck este o aplicație open source pentru marcaje și citire ulterioară pe NAS-ul TerraMaster: salvați pagini web din interfața web și citiți-le mai târziu fără distrageri, cu etichete, favorite și căutare în text integral. Ambalat din imaginea de container oficială Readeck (licență AGPL-3.0) cu SQLite încorporat, un singur container este o instalare completă. Niciun cont nu este pre-creat: la prima utilizare, creați contul de administrator în interfața web. Până când acel prim cont există, oricine poate ajunge la port l-ar putea crea primul, deci configurați-l prompt, folosiți doar într-un LAN de încredere până atunci și nu expuneți în afara LAN înainte ca configurarea să fie completă. Cheia secretă este generată automat la prima pornire și stocată în folderul de date. Datele sunt stocate în folderul de date TOS; faceți o copie de rezervă împreună cu restul datelor NAS și păstrați copia privată."
+
+[th-th]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck คือแอปบุ๊กมาร์กและอ่านภายหลังแบบโอเพนซอร์สสำหรับ TerraMaster NAS ของคุณ: บันทึกหน้าเว็บจากอินเทอร์เฟซเว็บและอ่านภายหลังโดยไม่มีสิ่งรบกวน พร้อมป้ายกำกับ รายการโปรด และการค้นหาข้อความเต็มรูปแบบ บรรจุจากอิมเมจคอนเทนเนอร์อย่างเป็นทางการของ Readeck (สัญญาอนุญาต AGPL-3.0) พร้อม SQLite ในตัว คอนเทนเนอร์เดียวจึงเป็นการติดตั้งที่สมบูรณ์ ไม่มีบัญชีที่สร้างไว้ล่วงหน้า: เมื่อใช้ครั้งแรก ให้สร้างบัญชีผู้ดูแลระบบในอินเทอร์เฟซเว็บ จนกว่าบัญชีแรกนั้นจะมีอยู่ ใครก็ตามที่เข้าถึงพอร์ตได้อาจสร้างมันก่อน ดังนั้นตั้งค่าทันที ใช้เฉพาะใน LAN ที่เชื่อถือได้จนถึงตอนนั้น และอย่าเปิดออกนอก LAN ก่อนการตั้งค่าเสร็จสมบูรณ์ คีย์ลับจะถูกสร้างโดยอัตโนมัติเมื่อเริ่มครั้งแรกและเก็บไว้ในโฟลเดอร์ข้อมูล ข้อมูลถูกเก็บในโฟลเดอร์ข้อมูล TOS สำรองข้อมูลพร้อมกับข้อมูล NAS ที่เหลือและเก็บข้อมูลสำรองไว้เป็นส่วนตัว"
+
+[vi-vn]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck là ứng dụng dấu trang và đọc sau mã nguồn mở cho NAS TerraMaster của bạn: lưu trang web từ giao diện web và đọc sau mà không bị phân tâm, với nhãn, mục yêu thích và tìm kiếm toàn văn. Được đóng gói từ hình ảnh container chính thức của Readeck (giấy phép AGPL-3.0) với SQLite tích hợp, một container duy nhất là bản cài đặt hoàn chỉnh. Không có tài khoản nào được tạo sẵn: khi sử dụng lần đầu, hãy tạo tài khoản quản trị viên trong giao diện web. Cho đến khi tài khoản đầu tiên đó tồn tại, bất kỳ ai có thể truy cập cổng đều có thể tạo nó trước, vì vậy hãy thiết lập ngay, chỉ sử dụng trong LAN đáng tin cậy cho đến lúc đó và không phơi bày ra ngoài LAN trước khi thiết lập hoàn tất. Khóa bí mật được tạo tự động khi khởi động lần đầu và lưu trong thư mục dữ liệu. Dữ liệu được lưu trong thư mục dữ liệu TOS; sao lưu cùng với phần còn lại của dữ liệu NAS và giữ bản sao lưu riêng tư."
+
+[id-id]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck adalah aplikasi markah dan baca-nanti sumber terbuka untuk NAS TerraMaster Anda: simpan halaman web dari antarmuka web dan baca nanti tanpa gangguan, dengan label, favorit, dan pencarian teks lengkap. Dikemas dari image kontainer resmi Readeck (lisensi AGPL-3.0) dengan SQLite tertanam, satu kontainer adalah instalasi lengkap. Tidak ada akun yang dibuat sebelumnya: saat pertama kali digunakan, buat akun administrator di antarmuka web. Sampai akun pertama itu ada, siapa pun yang dapat mencapai port dapat membuatnya terlebih dahulu, jadi segera atur, gunakan hanya di LAN tepercaya sampai saat itu, dan jangan paparkan ke luar LAN sebelum pengaturan selesai. Kunci rahasia dibuat secara otomatis saat pertama kali dimulai dan disimpan di folder data. Data disimpan di folder data TOS; cadangkan bersama data NAS lainnya dan jaga cadangan tetap pribadi."
+
+[ar-sa]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck هو تطبيق مفتوح المصدر للإشارات المرجعية والقراءة لاحقًا لجهاز TerraMaster NAS الخاص بك: احفظ صفحات الويب من واجهة الويب واقرأها لاحقًا دون تشتيت، مع التصنيفات والمفضلة والبحث في النص الكامل. مُعبأ من صورة الحاوية الرسمية لـ Readeck (رخصة AGPL-3.0) مع SQLite مدمج، لذا حاوية واحدة هي تثبيت كامل. لا يوجد حساب مُنشأ مسبقًا: عند أول استخدام، أنشئ حساب المسؤول في واجهة الويب. وحتى يوجد ذلك الحساب الأول، يمكن لأي شخص يصل إلى المنفذ إنشاؤه أولًا، لذا قم بإعداده فورًا واستخدمه فقط على شبكة محلية موثوقة حتى ذلك الحين ولا تعرّضه خارجها قبل اكتمال الإعداد. يُنشأ المفتاح السري تلقائيًا عند أول تشغيل ويُحفظ في مجلد البيانات. تُحفظ البيانات في مجلد بيانات TOS؛ انسخه احتياطيًا مع بقية بيانات NAS وحافظ على خصوصية النسخة الاحتياطية."
+
+[he-il]
+name = "Readeck"
+auth = "__PUBLISHER__"
+descript = "Readeck היא אפליקציית סימניות וקריאה-מאוחר בקוד פתוח עבור TerraMaster NAS שלך: שמור דפי אינטרנט מממשק האינטרנט וקרא אותם מאוחר יותר ללא הסחות דעת, עם תוויות, מועדפים וחיפוש טקסט מלא. ארוז מתמונת המכולה הרשמית של Readeck (רישיון AGPL-3.0) עם SQLite מובנה, כך שמכולה אחת היא התקנה מלאה. אין חשבון שנוצר מראש: בשימוש ראשון, צור את חשבון המנהל בממשק האינטרנט. עד שהחשבון הראשון הזה קיים, כל מי שיכול להגיע לפורט יכול ליצור אותו ראשון, לכן הגדר אותו מיד, השתמש רק ברשת מקומית מהימנה עד אז ואל תחשוף מחוץ לרשת לפני שההגדרה הושלמה. המפתח הסודי נוצר אוטומטית בהפעלה הראשונה ונשמר בתיקיית הנתונים. הנתונים נשמרים בתיקיית הנתונים של TOS; גבה אותה עם שאר נתוני ה-NAS ושמור על הגיבוי פרטי."

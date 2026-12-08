@@ -1,0 +1,57 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Readeck image, latest stable release 0.23.6
+    # (the whole bookmark / read-it-later server is one
+    # BusyBox container, AGPL-3.0, port 8000).
+    image: codeberg.org/readeck/readeck:0.23.6
+    container_name: __APP_ID__
+    hostname: readeck
+    restart: unless-stopped
+    volumes:
+      # Official layout: /readeck is the image's declared
+      # volume and working directory. On first start
+      # Readeck creates config.toml there (with a randomly
+      # generated secret key) plus data/ holding the
+      # embedded SQLite database and saved articles. It is
+      # the TOS data folder itself. Back the whole folder
+      # up with the rest of the NAS data; it contains the
+      # secret key, so keep the backup private.
+      - /Volume1/DockerAppData/__APP_ID__/data:/readeck
+    # Web interface only (port 8000 inside the container).
+    ports:
+      - "18131:8000"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # The image default listen address, stated
+      # explicitly. READECK_SERVER_PORT is intentionally
+      # left unset so the generated config.toml port (8000)
+      # applies, matching the published port above.
+      - READECK_SERVER_HOST=0.0.0.0
+    # No command: override — the image command boots the
+    # server as-is (serve -config config.toml) and creates
+    # its configuration with a generated secret key on
+    # first start; no fixed secret is embedded. No account
+    # is packaged: on first use, create the administrator
+    # account in the web interface. Until that first
+    # account exists, anyone who can reach the port could
+    # create it first, so do it promptly and keep it on a
+    # trusted LAN until then; the .lang says so in all 26
+    # languages. Embedded SQLite is the upstream default,
+    # so no external database is needed.
+    healthcheck:
+      # Upstream's own healthcheck command, as documented
+      # in the official compose example (the image has no
+      # HEALTHCHECK of its own; the binary probes the
+      # running server using config.toml).
+      test: ["CMD", "/bin/readeck", "healthcheck", "-config", "config.toml"]
+      interval: 60s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+
+x-app-meta:
+  web:
+    port: 18131
+    protocol: http
