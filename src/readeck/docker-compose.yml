@@ -7,17 +7,19 @@ services:
     # BusyBox container, AGPL-3.0, port 8000).
     image: codeberg.org/readeck/readeck:0.23.6
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 1000:1000.
+    user: "1000:1000"
     hostname: readeck
     restart: unless-stopped
+    # Official layout: /readeck is the image's declared
+    # volume and working directory. On first start
+    # Readeck creates config.toml there (with a randomly
+    # generated secret key) plus data/ holding the
+    # embedded SQLite database and saved articles. It is
+    # the TOS data folder itself. Back the whole folder
+    # up with the rest of the NAS data; it contains the
+    # secret key, so keep the backup private.
     volumes:
-      # Official layout: /readeck is the image's declared
-      # volume and working directory. On first start
-      # Readeck creates config.toml there (with a randomly
-      # generated secret key) plus data/ holding the
-      # embedded SQLite database and saved articles. It is
-      # the TOS data folder itself. Back the whole folder
-      # up with the rest of the NAS data; it contains the
-      # secret key, so keep the backup private.
       - /Volume1/DockerAppData/__APP_ID__/data:/readeck
     # Web interface only (port 8000 inside the container).
     ports:
